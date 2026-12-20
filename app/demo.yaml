@@ -9,7 +9,7 @@ spec:
     spec:
       containers:
       - name: web
-        image: registry.access.redhat.com/ubi9/httpd-24:1-1758514242
+        image: registry.access.redhat.com/ubi9/httpd-24:9.9-1797509420
         imagePullPolicy: IfNotPresent
         ports: [{containerPort: 8080}]
 ---
